@@ -1,0 +1,18 @@
+syntax="proto3";
+
+option java_outer_classname="DocumentProto";
+option java_package = "com.iwbar.grpc";
+
+
+service CreateDocumentGrpc{
+  rpc createDocument (DocumentRequest) returns (DocumentResponse){}
+}
+
+message DocumentRequest{
+    string name = 1;
+    string passport = 2;
+}
+
+message DocumentResponse{
+    string DocumentResponse = 1;
+}

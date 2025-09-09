@@ -1,0 +1,15 @@
+
+spring:
+  application:
+    name: micro-iwbar
+  datasource:
+    url: jdbc:postgresql://localhost:5433/user-db
+    username: admin
+    password: admin
+grpc:
+  client:
+    appUserGrpcService:
+      address: static://localhost:9090
+      negotiationType: plaintext
+
+
